@@ -1,0 +1,6 @@
+{
+  "name": "BEYOND - Dating Without Borders",
+  "description": "A premium global dating, travel, and social connection platform for adult gay men worldwide with AI compatibility matching, real-time translation, and travel mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
